@@ -1,0 +1,41 @@
+# ============================================================
+# Vivado Generated Build Artifacts — Do NOT commit these
+# ============================================================
+
+# Vivado cache and hardware files
+UART_Project.cache/
+UART_Project.hw/
+UART_Project.ip_user_files/
+UART_Project.sim/
+
+# Vivado logs and journals
+vivado.jou
+vivado.log
+vivado_*.backup.jou
+vivado_*.backup.log
+
+# Vivado runs directory
+*.runs/
+
+# Webtalk logs
+.Xil/
+webtalk*.jou
+webtalk*.log
+
+# Bitstream and programming files
+*.bit
+*.bin
+*.mcs
+*.prm
+
+# Waveform dump files (from simulation)
+*.vcd
+*.wdb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
